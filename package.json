@@ -2,7 +2,7 @@
   "name": "basic-math",
   "version": "0.1.0",
   "private": false,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENCE",
   "dependencies": {
     "@material-ui/core": "^1.4.0",
     "material-ui": "^0.20.1",
